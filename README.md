@@ -36,13 +36,3 @@ Il generatore accetta solo nomi `ClienteN` e note vuote nei dati degli ordini
 destinati alla demo. Questo controllo aiuta a prevenire caricamenti accidentali,
 ma non sostituisce la revisione dei dati prima di pubblicarli.
 
-## Dati privati
-
-Conserva i dati operativi nel tuo Foglio Google privato, separato da questa demo.
-Non aggiungere al repository esportazioni reali, backup originali, tabelle di
-corrispondenza dei clienti, credenziali, PIN, IBAN o link personali di pagamento.
-Il PIN e le configurazioni dei pagamenti sono gestiti nelle proprietà script di
-Google Apps Script e non sono inclusi nei sorgenti.
-
-Le note libere degli ordini e del listino sono state svuotate e i metadati
-dell'Excel sostituiti con valori generici. L'anteprima incorpora solo i dati della demo.
