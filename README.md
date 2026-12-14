@@ -1,7 +1,24 @@
 # Gestione Ordini Just
 
-Web app in italiano per Google Apps Script e Fogli Google: ordini, clienti,
-promozioni, listino, sconti e pagamenti.
+Applicazione web per gestire gli ordini dei prodotti Just da computer e telefono. L’interfaccia è realizzata con HTML, CSS e JavaScript; Google Apps Script legge e salva i dati in un Foglio Google.
+
+## Cosa permette di fare
+
+- Registrare e modificare ordini e promozioni.
+- Consultare ordini per data e cliente, cercarli e filtrare quelli pagati o da pagare.
+- Gestire prodotti, listino e sconti.
+- Segnare i pagamenti e visualizzare gli importi ancora da incassare.
+- Consultare lo storico dei clienti e una dashboard con vendite e statistiche.
+- Tenere traccia della scorta, separandola dai totali degli ordini.
+
+L’accesso all’app richiede un PIN configurato nelle proprietà di Apps Script. I dati dell’app pubblicata si trovano nel Foglio Google collegato allo script.
+
+## File del progetto
+
+Il codice e i file di supporto sono nella cartella `Just_App_Ordini_Google`. `Code.gs` contiene la parte server e `Index.html` l’interfaccia. `ISTRUZIONI.txt` spiega come configurare l’app su Google.
+
+`ANTEPRIMA (apri nel browser).html` permette di provare l’interfaccia in locale: le modifiche fatte nell’anteprima non vengono salvate.
+Su GitHub apri README.md, premi l’icona della matita, incol
 
 ## Prova locale
 
