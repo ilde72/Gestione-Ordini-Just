@@ -1,0 +1,59 @@
+APP GESTIONE ORDINI JUST – messa online con Google (circa 10 minuti)
+==================================================================
+
+PRIMA DI TUTTO puoi provarla: fai doppio clic su "ANTEPRIMA (apri nel browser).html".
+Funziona con qualsiasi PIN e usa dati dimostrativi con clienti fittizi, ma le modifiche non vengono salvate.
+Quel file serve solo per guardare: NON va caricato su Google.
+
+Per la messa online servono questi 3 file:
+  - DATI ORDINI per Google.xlsx  -> dati dimostrativi con clienti fittizi
+  - Code.gs                      -> il "motore" dell'app
+  - Index.html                   -> la pagina che vedi sul telefono o sul computer
+
+
+1) CARICA I DATI SU GOOGLE DRIVE
+   - Vai su drive.google.com e trascina dentro "DATI ORDINI per Google.xlsx".
+   - Fai doppio clic sul file, poi menu  File > Salva come Fogli Google.
+   - Si apre una nuova scheda con il Foglio Google: da qui in avanti usa SOLO questo
+     (il file .xlsx caricato puoi anche eliminarlo).
+   - Controlla che ci siano i fogli: Ordini, Promo, Listino, Sconti, Regole.
+     Non rinominarli e non cambiare le intestazioni della riga 1.
+
+2) INCOLLA IL CODICE
+   - Nel Foglio Google: menu  Estensioni > Apps Script.
+   - A sinistra c'è il file "Codice.gs": cancella tutto quello che contiene e incolla
+     il contenuto di Code.gs (aprilo con il Blocco note, Ctrl+A, Ctrl+C).
+   - Clicca il "+" accanto a "File" > HTML, chiamalo esattamente  Index
+     (senza .html), cancella il contenuto e incolla tutto Index.html.
+   - Clicca l'icona del dischetto per salvare.
+
+3) SCEGLI IL PIN
+   - A sinistra clicca l'ingranaggio "Impostazioni progetto".
+   - In fondo, "Proprietà script" > Aggiungi proprietà script:
+        Proprietà:  PIN
+        Valore:     il codice che vuoi usare (es. 4 o 6 cifre)
+   - Salva le proprietà dello script.
+
+4) PUBBLICA L'APP
+   - In alto a destra:  Esegui il deployment > Nuovo deployment.
+   - Ingranaggio accanto a "Seleziona tipo" > App web.
+        Esegui come:      Me
+        Chi ha accesso:   Chiunque
+   - Clicca Esegui il deployment, poi Autorizza accesso e scegli il tuo account.
+     Google mostrerà "Google non ha verificato questa app": è normale per gli script
+     personali. Clicca  Avanzate > Vai a ... (non sicuro) > Consenti.
+   - Copia l'indirizzo "App web" (finisce con /exec): è il link pubblico dell'app.
+     Aprilo dal telefono e aggiungilo alla schermata Home (Condividi > Aggiungi a Home).
+
+COME FUNZIONA
+   - Chiunque abbia il link vede solo la richiesta del PIN: senza PIN non vede nessun dato.
+   - Ogni modifica fatta nell'app finisce nel Foglio Google (e viceversa: se correggi
+     il foglio a mano, nell'app basta premere il pulsante "aggiorna").
+   - In cima alla pagina Google mostra una striscia grigia "Questa applicazione è stata
+     creata da un utente di Google Apps Script": non si può togliere, è normale.
+   - Per cambiare il PIN: ripeti il punto 3. Chi l'aveva salvato dovrà reinserirlo.
+
+SE IN FUTURO AGGIORNI IL CODICE
+   - Incolla i nuovi Code.gs / Index.html, salva, poi
+     Esegui il deployment > Gestisci deployment > matita > Versione: Nuova versione > Esegui il deployment.
+     Il link resta lo stesso.

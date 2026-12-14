@@ -1,0 +1,23 @@
+# Dati privati, credenziali e copie locali
+.env
+.env.*
+!.env.example
+.clasp.json
+.clasprc.json
+credentials*.json
+*service-account*.json
+*secrets*
+*backup*
+*originale*
+*privato*
+*mapping*
+~$*
+*.bak
+*.zip
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+node_modules/
+.DS_Store
+Thumbs.db
